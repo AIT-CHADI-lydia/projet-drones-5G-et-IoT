@@ -1,0 +1,103 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/robots/bitcraze/crazyflie/protos/Crazyflie.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/floors/protos/UnevenTerrain.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/buildings/protos/Building.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/street_furniture/protos/Fence.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/humans/pedestrian/protos/Pedestrian.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/trees/protos/BigSassafras.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/animals/protos/Dog.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/vehicles/protos/toyota/ToyotaPriusSimple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/traffic/protos/ParkingMeter.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation -0.14322877490314775 0.11982358531124372 0.9824091950113774 1.7657398484489686
+  position 48.519635994459705 -21.033961201318636 10.695486753519035
+}
+TexturedBackground {
+}
+UnevenTerrain {
+  size 100 100 5
+}
+BigSassafras {
+  translation -23 -8 2
+  name "sassafras tree(1)"
+}
+Fence {
+  translation 50 -30 3.6
+  rotation 0.5773502691896258 0.5773502691896258 0.5773502691896258 0
+  name "fence(2)"
+  height 5.2
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    0 34 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation -29 -33 3.6
+  name "fence(1)"
+  height 5.2
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    0 71 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation 50 11 3.8
+  height 5.2
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    0 33 0
+  ]
+  horizontalBarsNumber 3
+}
+Crazyflie {
+  translation 14.800000000000013 1.0000000000000042 5
+  rotation 0.9019433187584238 0.41854984897634445 0.10636857463047776 0.025532805918250533
+  name "drone_2"
+  controller "drone_controller"
+  supervisor TRUE
+}
+TexturedBackgroundLight {
+}
+ParkingMeter {
+  translation 48 -1 3.6
+}
+Crazyflie {
+  translation 17.199999999999974 -1.0000000000000042 5
+  rotation 0.9893357169591703 -0.14564900921447088 -0.0010978450380170776 0.02507644680345523
+  name "drone_1"
+  controller "drone_controller"
+  supervisor TRUE
+}
+Building {
+  translation 0 0 2
+  floorHeight 6
+  roofHeight 9
+}
+BigSassafras {
+  translation -23 10 2
+}
+ToyotaPriusSimple {
+  translation 45 3 4
+  rotation 0 1 0 0
+}
+Pedestrian {
+  translation 30 2 4.8
+}
+Dog {
+  translation 26 0 3.6
+  rotation 0 0 1 -0.7853996938995746
+}
