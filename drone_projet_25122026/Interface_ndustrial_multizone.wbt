@@ -1,0 +1,577 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "../protos/Crazyflie.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/floors/protos/UnevenTerrain.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/buildings/protos/Building.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/street_furniture/protos/Fence.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/humans/pedestrian/protos/Pedestrian.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/trees/protos/BigSassafras.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/vehicles/protos/toyota/ToyotaPriusSimple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/76c14a842eba61ea4ac3ec9f13639304b80ef056/projects/objects/traffic/protos/ParkingMeter.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/appearances/protos/Asphalt.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/road/protos/StraightRoadSegment.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/ParkingLines.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/vehicles/protos/generic/TruckSimple.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/Warehouse.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/forklift/protos/Forklift.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/pallet/protos/WoodenPallet.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/factory/containers/protos/CardboardBox.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/obstacles/protos/OilBarrel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/buildings/protos/Silo.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/CautionSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/CautionPanel.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/StopSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/OrderSign.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/traffic/protos/OrderPanel.proto"
+
+WorldInfo {
+}
+Viewpoint {
+  orientation 0.2574222067219931 -0.018565123853383093 -0.9661206672371149 3.2807088189164406
+  position 98.18219121821636 12.8371431218132 34.632738930890405
+}
+TexturedBackground {
+}
+UnevenTerrain {
+  size 100 100 0.01
+  appearance Asphalt {
+  }
+}
+UnevenTerrain {
+  name "uneven terrain(1)"
+  size 100 100 0.01
+  appearance Asphalt {
+  }
+}
+Silo {
+  translation 0 35 0
+}
+Silo {
+  translation 0 25 0
+  name "silo(1)"
+}
+Silo {
+  translation 0 15 0
+  name "silo(2)"
+}
+DEF TRUCK_01 TruckSimple {
+  translation -6.535999999999636 1.5 0.1
+  rotation 0 0 1 3.141592653589793
+  color 0.85 0.85 0.85
+  name "camion_logistique_01"
+}
+DEF TRUCK_02 TruckSimple {
+  translation 25 -18 0.5
+  color 0.85 0.1 0.1
+  name "camion_logistique_02"
+}
+StraightRoadSegment {
+  translation -11 0 0.1
+  name "route_principale(1)"
+  width 6
+  length 60
+  rightBorderBoundingObject TRUE
+  leftBorderBoundingObject TRUE
+}
+ParkingLines {
+  translation 15 -10 0.1
+  numberOfCarParks 8
+  carParkLength 5
+  carParkWidth 2.5
+}
+DEF CAR_MOBILE_01 ToyotaPriusSimple {
+  translation -15 18.09599999999999 0.1
+  rotation 0 0 1 -1.5707963267948966
+  color 0 0.06 0.47
+  name "voiture_mobile_01"
+}
+ToyotaPriusSimple {
+  translation 23.75 -9 0.2
+  rotation 0 0 1 1.5708
+  color 0 0.06 0.47
+  name "vehicle(1voiture_parking_3"
+}
+ToyotaPriusSimple {
+  translation 28.75 -9 0.3
+  rotation -3.88407e-07 3.69431e-07 -1 -1.5708053071795867
+  color 0 0.06 0.47
+  name "vehicle(1voiture_parking_4"
+}
+ToyotaPriusSimple {
+  translation 26.25 -9 0.4
+  rotation 0 0 1 1.5708
+  color 0 0.06 0.47
+  name "vehicle(1voiture_parking_5"
+}
+ToyotaPriusSimple {
+  translation 18.75 -9 0.2
+  rotation 0 0 1 1.5708
+  color 0 0.06 0.47
+  name "vehicle(1voiture_parking_02"
+}
+BigSassafras {
+  translation -40 -8 2
+  name "sassafras tree(1)"
+}
+BigSassafras {
+  translation -40 -16 2
+  name "sassafras tree(3)"
+}
+BigSassafras {
+  translation -40 -1 2
+  name "sassafras tree(4)"
+}
+BigSassafras {
+  translation -40 11 2
+  name "sassafras tree(10)"
+}
+BigSassafras {
+  translation -40 17 2
+  name "sassafras tree(11)"
+}
+BigSassafras {
+  translation -40 33 2
+  name "sassafras tree(12)"
+}
+BigSassafras {
+  translation -40 39 2
+  name "sassafras tree(15)"
+}
+BigSassafras {
+  translation -40 45 2
+  name "sassafras tree(16)"
+}
+BigSassafras {
+  translation -40 28 2
+  name "sassafras tree(14)"
+}
+BigSassafras {
+  translation -40 22 2
+  name "sassafras tree(13)"
+}
+BigSassafras {
+  translation -40 -8 2
+  name "sassafras tree(2)"
+}
+Fence {
+  name "cloture_zone_chimique"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    -6 10 0
+    -6 42 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  name "cloture_zone_chimique(1)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    -6 10 0
+    -6 42 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  name "cloture_zone_chimique(3)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    10 42 0
+    10 10 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  name "cloture_zone_chimique(5)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    -6 42 0
+    10 42 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  name "cloture_zone_chimique(4)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    -6 10 0
+    -2 10 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  name "cloture_zone_chimique(7)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    2 10 0
+    10 10 0
+  ]
+  horizontalBarsNumber 3
+}
+CautionSign {
+  translation 6 8 0
+  name "danger_zone_chimique"
+  signBoards [
+    CautionPanel {
+      translation 0 0 -0.17
+      signImage [
+        "../../../../Screenshot 2026-12-20 223727.png"
+      ]
+    }
+  ]
+}
+StopSign {
+  translation 47 -15 0
+  rotation 0 0 1 1.5708
+  name "stop_entree_site"
+}
+OrderSign {
+  translation 15 -5 0
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "../../../../Screenshot 2026-12-20 224631.png"
+      ]
+    }
+  ]
+}
+Fence {
+  translation 10 10 0
+  name "cloture_zone_chimique(2)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    2 10 0
+    10 10 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation 10 10 0
+  name "cloture_zone_chimique(6)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    2 10 0
+    10 10 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation -48 -48 0
+  name "fence(1)"
+  height 5.2
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    0 96 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation -48 48 0
+  name "fence(2)"
+  height 5.2
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    96 0 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation -48 -48 0
+  name "fence(4)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    96 0 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation 48 -37 0
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    0 25 0
+  ]
+  horizontalBarsNumber 3
+}
+Fence {
+  translation 48 -2 0
+  name "fence(3)"
+  height 2.5
+  poleGap 0.4
+  poleRadius 0.09
+  path [
+    0 0 0
+    0 61 0
+  ]
+  horizontalBarsNumber 3
+}
+DEF drone_2 Crazyflie {
+  translation 45 -36.83647999999951 6
+  rotation 0 0 1 3.141592653589793
+  cameraRotation 0 1 0 0.523599
+  name "drone_2"
+  controller "drone_controller"
+  supervisor TRUE
+}
+DEF drone_3 Crazyflie {
+  translation 35.84176428836659 10.36049016489271 6
+  rotation 0 0 -1 1.5707963267948966
+  cameraRotation 0 1 0 0.523599
+  name "drone_3"
+  controller "drone_controller"
+  supervisor TRUE
+}
+TexturedBackgroundLight {
+}
+ParkingMeter {
+  translation 48 -1 3.6
+}
+DEF drone_1 Crazyflie {
+  translation -25 -10 10
+  cameraRotation 0 1 0 0.523599
+  name "drone_1"
+  controller "drone_controller"
+  supervisor TRUE
+}
+Building {
+  translation 5 -37 0.1
+  name "entrepot_logistique"
+  floorHeight 6
+  roofHeight 9
+}
+BigSassafras {
+  translation -40 6 2
+}
+BigSassafras {
+  translation -40 -22 2
+  name "sassafras tree(5)"
+}
+BigSassafras {
+  translation -40 -27 2
+  name "sassafras tree(6)"
+}
+BigSassafras {
+  translation -40 -34 2
+  name "sassafras tree(7)"
+}
+BigSassafras {
+  translation -40 -40 2
+  name "sassafras tree(8)"
+}
+BigSassafras {
+  translation -40 -46 2
+  name "sassafras tree(9)"
+}
+ToyotaPriusSimple {
+  translation 6 -12 0.4
+  rotation 0 1 0 0
+}
+DEF PERSON_02 Pedestrian {
+  hidden translation_2 -0.020192976851022518 2.220446049250313e-16 1.0254953288352242e-05
+  hidden rotation_2 0 1 0 0.10618181818180007
+  hidden translation_3 -0.03341810382662752 1.3877787807814457e-16 0.008268401039006112
+  hidden rotation_3 0 -1 0 0.35134545454546995
+  hidden translation_4 0.0020983346882364057 1.3877787807814457e-16 -0.00020449764314384167
+  hidden rotation_4 0 1 0 0.005672727272717913
+  hidden translation_5 0.005508470827200263 -1.6653345369377348e-16 0.0003701306950778527
+  hidden rotation_5 0 -1 0 0.029018181818173196
+  hidden translation_6 -0.032646461170663194 0 0.008213672503808972
+  hidden rotation_6 0 -1 0 0.3434909090909013
+  hidden translation_7 -0.07806016812629316 -1.3877787807814457e-16 -0.0008512198029967388
+  hidden rotation_7 0 -1 0 0.21043636363635146
+  hidden translation_8 -0.25621097940476817 -5.551115123125783e-17 -0.08821517432820863
+  hidden rotation_8 0 -0.9999999999999999 0 0.9282909090908474
+  hidden translation_9 0.7296357069068621 8.326672684688674e-17 -0.7981260120142674
+  hidden rotation_9 0 0.9999999999999999 0 1.5814909090908382
+  hidden translation_10 0.026366680446950896 5.551115123125783e-17 -0.002382982680895651
+  hidden rotation_10 0 1 0 0.022654545454540025
+  hidden translation_11 0.07693797563722105 -1.1102230246251565e-16 -0.0208485897333337
+  hidden rotation_11 0 1 0 0.2641454545454219
+  hidden translation_12 -0.09709470412761512 2.7755575615628914e-16 -0.0023732444811437325
+  hidden rotation_12 0 -1 0 0.12778181818183093
+  hidden translation_13 0.11199790106558777 0 -0.014315918090097579
+  hidden rotation_13 0 1 0 0.0966545454545172
+  hidden translation_14 -0.01621136666421199 0 0.0007941437929317452
+  hidden rotation_14 0 1 0 0.043854545454533385
+  translation 35 -2.014400000000002 1.3473818181818182
+  rotation 0 0 1 1.5707963267948966
+  controllerArgs [
+    "--trajectory"
+    "35 5, 35 15, 35 5, 35 -5"
+    "--speed"
+    "1.2"
+  ]
+  shirtColor 0.666667 0 0
+  rightLegAngle -1.1210181818181824
+  rightLowerLegAngle 1.7014909090909094
+  rightFootAngle -0.06083636363636402
+  leftLegAngle 0.23214545454545488
+  leftLowerLegAngle 0.13083636363636403
+  leftFootAngle 0.2990545454545463
+  rightArmAngle 0.5322181818181838
+  rightLowerArmAngle -0.6646545454545468
+  rightHandAngle 0.11214545454545487
+  leftArmAngle -0.3253090909090923
+  leftLowerArmAngle -0.561672727272728
+  leftHandAngle -0.24476363636363657
+  headAngle 0.005890909090908849
+}
+CardboardBox {
+  translation 40 -36 0.3
+  name "marchandise_01"
+}
+OrderSign {
+  translation 5 -10 0
+  name "order sign(1)"
+  signBoards [
+    OrderPanel {
+      translation 0.026 0 -0.175
+      signImage [
+        "../../../../Screenshot 2026-12-20 224934.png"
+      ]
+    }
+  ]
+}
+Warehouse {
+  translation 28 25 0.1
+  rotation 0 0 1 1.5708
+  name "usine_production"
+}
+Forklift {
+  translation 40.02453128787817 -31.113356485838786 0.32495558763144183
+  rotation 0.9998840046619677 0.010649927096613592 0.010888354971387874 1.5277489747312787
+  name "chariot_logistique"
+}
+WoodenPallet {
+  translation 35 -30 0.1
+}
+DEF PERSON_01 Pedestrian {
+  hidden translation_2 0.17460909730523108 2.220446049250313e-16 0.14396217650509852
+  hidden rotation_2 0 -1 0 1.2738181818182015
+  hidden translation_3 0.016248074950450914 1.3877787807814457e-16 -0.009153515448298899
+  hidden rotation_3 0 1 0 0.18963636363637837
+  hidden translation_4 0.07835798105002675 0 -0.016057959360205598
+  hidden rotation_4 0 0.9999999999999999 0 0.21563636363626368
+  hidden translation_5 -0.1824549566090694 0 0.10963030458584527
+  hidden rotation_5 0 1 0 1.1872727272727366
+  hidden translation_6 -0.05642891899914322 -1.1102230246251565e-16 0.007108653685032523
+  hidden rotation_6 0 -1 0 0.5858181818181816
+  hidden translation_7 0.036630902521714276 -8.326672684688674e-17 -0.005316556718125032
+  hidden rotation_7 0 1 0 0.09963636363635947
+  hidden translation_8 -0.02861002024037284 8.326672684688674e-17 0.002440520369006105
+  hidden rotation_8 0 -1 0 0.09490909090910774
+  hidden translation_9 0.7050145981864786 0 -0.5644148767089653
+  hidden rotation_9 0 0.9999999999999999 0 1.2712727272727522
+  hidden translation_10 -0.0695987392213877 2.7755575615628914e-17 0.0034122489581869253
+  hidden rotation_10 0 -1 0 0.05963636363638418
+  hidden translation_11 -0.14310569398284992 -8.326672684688674e-17 -0.015449097930941624
+  hidden rotation_11 0 -1 0 0.4801818181817704
+  hidden translation_12 -0.018523435207259603 -2.7755575615628914e-17 0.000505284965567121
+  hidden rotation_12 0 -1 0 0.024363636363706528
+  hidden translation_13 -0.38000383115557146 -5.551115123125783e-17 -0.03241764394825841
+  hidden rotation_13 0 -1 0 0.3278181818181968
+  hidden translation_14 -0.061331051204988364 0 0.006803247352084485
+  hidden rotation_14 0 1 0 0.1669090909090887
+  translation 42 -36.768 1.244181818181818
+  rotation 0 0 1 1.5707963267948966
+  name "marchandise_01(1)"
+  controllerArgs [
+    "--trajectory"
+    "36 -40, 42 -40, 42 -30, 36 -30"
+    "--speed"
+    "1.5"
+  ]
+  shirtColor 0 0.333333 1
+  rightLegAngle 0.002727272727283042
+  rightLowerLegAngle 0.7367272727272604
+  rightFootAngle -0.011454545454546976
+  leftLegAngle -0.6414545454545469
+  leftLowerLegAngle 0.6363636363636325
+  leftFootAngle -0.20945454545454936
+  rightArmAngle -0.6480000000000024
+  rightLowerArmAngle -0.12218181818182046
+  rightHandAngle 0.05018181818181688
+  leftArmAngle 0.6247272727272747
+  leftLowerArmAngle -0.4176363636363627
+  leftHandAngle 0.11636363636363854
+  headAngle 0.12763636363636266
+}
+Pedestrian {
+  translation 40 -36 0.9
+  name "marchandise_02"
+}
+Pedestrian {
+  translation 40 -37 0.9
+  name "marchandise_03"
+}
+Pedestrian {
+  translation 41 -37 0.9
+  name "marchandise_04"
+}
+Pedestrian {
+  translation 42 -36 0.9
+  name "marchandise_05"
+}
+OilBarrel {
+  translation 5 20 0.44
+  rotation 0 -0.7071067811865475 0.7071067811865475 0
+  name "fut_chimique_01"
+}
+OilBarrel {
+  translation 6 20 0.44
+  rotation 0 -0.7071067811865475 0.7071067811865475 0
+  name "fut_chimique_02"
+}
+OilBarrel {
+  translation 7 20 0.44
+  rotation 0 -0.7071067811865475 0.7071067811865475 0
+  name "fut_chimique_03"
+}
+OilBarrel {
+  translation 5 21 0.44
+  rotation 0 -0.7071067811865475 0.7071067811865475 0
+  name "fut_chimique_04"
+}
+OilBarrel {
+  translation 6 21 0.44
+  rotation 0 -0.7071067811865475 0.7071067811865475 0
+  name "fut_chimique_05"
+}
+OilBarrel {
+  translation 7 21 0.44
+  rotation 0 -0.7071067811865475 0.7071067811865475 0
+  name "fut_chimique_06"
+}
+StraightRoadSegment {
+  translation -15 -40 0.2
+  rotation 0 0 1 1.5708
+  width 6
+  length 87
+}
